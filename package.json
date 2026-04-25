@@ -1,0 +1,10 @@
+{
+  "name": "@primal/shared-ui",
+  "version": "0.1.0",
+  "description": "Shared UI components for Primal Lifestyle modules",
+  "main": "src/index.js",
+  "files": ["src"],
+  "peerDependencies": {
+    "react": ">=17"
+  }
+}
